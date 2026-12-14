@@ -1,0 +1,702 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Military retention best practices</title>
+<meta name="claude:search" content="Opens on a password-protected KWAKU Rediscovered front page in navy and gold. A visual briefing on how armed forces worldwide keep their people, built on a 2002 Sirota attrition study: bonuses, pay, family, career and leadership practices in eight countries, with charts and a ten-point playbook. Includes a KWAKU retention diagnostic: score 20 practices 1 to 5 with relevance, see a live priority matrix and recommendations, and print a report. Olive and gold field-briefing style.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0f110b);--ink:light-dark(#16180f,#ecebe2);--mute:light-dark(#555a47,#b4b5a6);
+--olive:light-dark(#3f4a1d,#262d12);--oliveInk:#f3f1e4;--khaki:light-dark(#eeecdf,#1b1f12);
+--line:light-dark(#d6d3c0,#343a24);--gold:light-dark(#a87a06,#e2b23c);--card:light-dark(#ffffff,#151809);
+--bar:light-dark(#5d6935,#9aa86a);--barS:light-dark(#c9ccb0,#3d4527);--red:light-dark(#b3361f,#ef7a5f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,Inter,sans-serif;line-height:1.08;text-wrap:balance;margin:0 0 .4em}
+h1{font-size:clamp(32px,5vw,50px);font-weight:800}
+h2{font-size:clamp(26px,3.4vw,34px);font-weight:700}
+h3{font-size:19px;font-weight:700}
+p{max-width:70ch;margin:0 0 1em}
+a{color:inherit}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.band.alt{background:var(--khaki)}
+.wrap{max-width:1240px;margin:0 auto}
+.hero{background:var(--olive);color:var(--oliveInk)}
+.hero p{color:#dcdac9}
+.lede{font-size:17px}
+.note{font-size:13px;color:var(--mute)}
+.hero .note{color:#c4c2ae}
+html{scroll-padding-top:72px}
+nav.scroll{display:flex;gap:6px;overflow-x:auto;white-space:nowrap;padding:8px max(5vw,16px);border-bottom:1px solid var(--line);background:var(--bg);position:sticky;top:0;z-index:5}
+nav.scroll .navt{display:none}
+nav a{flex:none;color:var(--ink);text-decoration:none;padding:10px 12px;border-radius:8px;font-size:14px;font-weight:600;line-height:1.3}
+nav a.on{background:var(--olive);color:var(--oliveInk)}
+nav a:hover,nav a:focus-visible{outline:2px solid var(--gold);outline-offset:-2px}
+@media(min-width:800px){
+body{padding-left:230px}
+nav.scroll{position:fixed;left:0;top:0;bottom:0;width:230px;flex-direction:column;gap:2px;overflow-x:hidden;overflow-y:auto;white-space:normal;padding:22px 14px;border-bottom:0;border-right:1px solid var(--line);background:var(--khaki)}
+nav.scroll .navt{display:block;font:800 17px/1.2 Archivo,sans-serif;padding:0 12px 14px;margin-bottom:6px;border-bottom:1px solid var(--line)}
+html{scroll-padding-top:16px}}
+.heroGrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:32px;align-items:center}
+@media(max-width:1000px){.heroGrid{grid-template-columns:minmax(0,1fr)}}
+.levers{display:grid;gap:10px}
+.lev{display:grid;grid-template-columns:120px minmax(0,1fr);gap:12px;align-items:stretch}
+.lev b{font:700 15px/1.2 Archivo,sans-serif;color:#f0c94a;display:flex;align-items:center}
+.lev .row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.lev .row span{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:8px;padding:8px 10px;font-size:13px;line-height:1.35;color:#ecebdc}
+.lev .row span.hot{background:#b8860b;border-color:#e2b23c;color:#16180f;font-weight:600}
+.levh{display:grid;grid-template-columns:120px minmax(0,1fr);gap:12px}
+.levh .row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;font:700 13px Archivo,sans-serif;color:#c4c2ae}
+@media(max-width:560px){.lev,.levh{grid-template-columns:minmax(0,1fr)}.levh b{display:none}}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(170px,100%),1fr));gap:1px;background:#5d6935;border:1px solid #5d6935;margin-top:28px}
+.figs div{background:var(--olive);padding:14px 16px}
+.figs b{display:block;font:800 clamp(24px,2.4vw,32px)/1.1 Archivo,sans-serif;color:#f0c94a}
+.figs span{font-size:14px;color:#dcdac9}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(340px,100%),1fr));gap:24px}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px}
+.card ul{margin:.3em 0 0;padding-left:1.2em}.card li{margin:.3em 0}
+.panel{background:var(--khaki);border-radius:12px;padding:20px}
+.alt .panel{background:var(--card);border:1px solid var(--line)}
+.tag{display:inline-block;font-size:13px;font-weight:600;padding:3px 10px;border-radius:99px;background:var(--olive);color:var(--oliveInk);margin:0 6px 8px 0}
+.tag.g{background:var(--gold);color:#16180f}
+.big{font:800 clamp(28px,3vw,38px)/1 Archivo,sans-serif;color:var(--gold);display:block;margin:6px 0}
+/* bars */
+.bars{display:grid;gap:8px;margin:12px 0}
+.br{display:grid;grid-template-columns:minmax(90px,170px) minmax(0,1fr) 64px;gap:10px;align-items:center;font-size:14px}
+.br .t{height:22px;background:var(--barS);border-radius:4px;overflow:hidden}
+.br .t i{display:block;height:100%;background:var(--bar);border-radius:0 4px 4px 0}
+.br.hl .t i{background:var(--gold)}
+.br em{font-style:normal;font-weight:600;text-align:right}
+.stackbar{display:flex;gap:2px;height:46px;margin:14px 0 8px}
+.stackbar div{display:flex;align-items:center;justify-content:center;color:#fff;font:700 15px Archivo,sans-serif;border-radius:4px}
+.lg{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px}
+.lg span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px;background:var(--c)}
+/* lifecycle */
+.life{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px;margin-top:18px}
+@media(max-width:760px){.life{grid-template-columns:minmax(0,1fr)}}
+.st{background:var(--card);border:1px solid var(--line);padding:16px;position:relative}
+.st:first-child{border-radius:12px 0 0 12px}.st:last-child{border-radius:0 12px 12px 0}
+@media(max-width:760px){.st:first-child{border-radius:12px 12px 0 0}.st:last-child{border-radius:0 0 12px 12px}}
+.st h3{margin-bottom:4px}
+.risk{display:flex;gap:3px;margin:8px 0 10px}.risk i{width:22px;height:8px;border-radius:2px;background:var(--barS)}.risk i.on{background:var(--red)}
+.st .why{font-size:14px;color:var(--mute);margin-bottom:8px}
+.st ul{margin:0;padding-left:1.1em;font-size:14px}
+/* matrix */
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{padding:8px 8px;border-bottom:1px solid var(--line);text-align:center;vertical-align:middle}
+th:first-child,td:first-child{text-align:left}
+thead th{font:700 13px Archivo,sans-serif;background:var(--olive);color:var(--oliveInk)}
+.dot{display:inline-block;width:16px;height:16px;border-radius:50%;background:var(--bar)}
+.dot.s{background:var(--gold)}
+.scrollx{overflow-x:auto}
+/* country cards */
+.cc h3{display:flex;justify-content:space-between;gap:8px;align-items:baseline}
+.cc h3 small{font:600 12px Inter,sans-serif;color:var(--mute)}
+.kpi{display:flex;flex-wrap:wrap;gap:14px;margin:6px 0 8px}
+.kpi div{border-left:3px solid var(--gold);padding-left:8px}
+.kpi b{display:block;font:800 22px/1.1 Archivo,sans-serif}
+.kpi span{font-size:12px;color:var(--mute)}
+.cc p{font-size:14px;margin:.4em 0}
+.lesson{font-size:14px;background:var(--khaki);border-radius:8px;padding:8px 10px;margin-top:8px}
+.alt .lesson{background:var(--bg)}
+/* playbook */
+.pb{counter-reset:p;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:14px}
+.pb .card{position:relative;padding-left:62px}
+.pb .card::before{counter-increment:p;content:counter(p);position:absolute;left:16px;top:16px;width:34px;height:34px;border-radius:50%;background:var(--olive);color:#f0c94a;font:800 16px/34px Archivo,sans-serif;text-align:center}
+.pb .card p{font-size:14px;margin:.3em 0 0}
+.pb .src{font-size:12px;color:var(--mute);margin-top:6px}
+.flow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:12px 0}
+.flow span{background:var(--olive);color:var(--oliveInk);padding:8px 12px;border-radius:8px;font-size:14px;font-weight:600}
+.flow i{font-style:normal;color:var(--gold);font-weight:800}
+.src ol{font-size:13px;columns:2 340px;column-gap:32px;padding-left:1.4em}
+.src li{margin:.25em 0;break-inside:avoid}
+@media(max-width:600px){table{font-size:13px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+
+/* ---- retention diagnostic ---- */
+body[data-view=dx] #mainview,body:not([data-view=dx]) #dxview{display:none}
+body[data-view=dx] nav .gmain,body:not([data-view=dx]) nav .gdx{display:none}
+nav .grp{display:contents}
+nav a.dxlink,nav .gdx .back{background:#b8860b;color:#16180f!important;font-weight:700}
+@media(min-width:800px){nav a.dxlink,nav .gdx .back{margin-bottom:8px}}
+.dxcta{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:12px 22px;border-radius:999px;background:#e2b23c;color:#16180f;font:700 16px Inter,sans-serif;text-decoration:none;margin-top:14px}
+.dxcta:hover,.dxcta:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.kwtop{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;margin-bottom:22px}
+.kwlogo{height:72px;width:auto;border-radius:8px;display:block}
+.backbtn{display:inline-flex;align-items:center;min-height:44px;padding:10px 18px;border-radius:999px;background:#e2b23c;color:#16180f;font-weight:700;text-decoration:none}
+.backbtn:focus-visible,.backbtn:hover{outline:3px solid #fff;outline-offset:2px}
+.backbtn.dark2{background:var(--olive);color:#fff;margin-top:18px}
+.dxhero{background:var(--olive);color:var(--oliveInk)}.dxhero p{color:#dcdac9}
+.dxmeta{display:flex;flex-wrap:wrap;gap:12px;align-items:end;margin-top:18px}
+.dxfields{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:10px;width:100%}
+.dxmeta label{display:grid;gap:4px;font-size:14px;color:#dcdac9}
+.dxmeta input{font:16px Inter,sans-serif;padding:10px 12px;border-radius:8px;border:1px solid #6f7b45;background:#323b16;color:#fff;width:100%}
+.dxbtn{min-height:44px;padding:10px 16px;border-radius:999px;border:2px solid #e2b23c;background:transparent;color:inherit;font:600 15px Inter,sans-serif;cursor:pointer}
+.dxbtn:hover,.dxbtn:focus-visible{background:#e2b23c;color:#16180f;outline:none}
+.dxbtn.dark3{border-color:var(--olive);color:var(--ink)}.dxbtn.dark3:hover,.dxbtn.dark3:focus-visible{background:var(--olive);color:#fff}
+.scale{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;color:#dcdac9;margin-top:14px}.scale b{color:#f0c94a}
+.dom{margin-top:30px}
+.dom>h3{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;align-items:baseline;font-size:22px;border-bottom:3px solid var(--bar);padding-bottom:6px}
+.dom>h3 small{font:600 14px Inter,sans-serif;color:var(--mute)}
+.qgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(330px,100%),1fr));gap:12px;margin-top:12px}
+.q{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:grid;gap:10px;align-content:start}
+.q.done{border-color:var(--bar);box-shadow:inset 4px 0 0 var(--bar)}
+.qh{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px;align-items:start}
+.qn{width:34px;height:34px;border-radius:50%;background:var(--olive);color:#f0c94a;font:800 15px/34px Archivo,sans-serif;text-align:center}
+.qh b{display:block;font-family:Archivo,sans-serif;font-size:16px}
+.qh p{margin:2px 0 0;font-size:15px}
+.ctl{display:grid;gap:6px}.ctl>span{font-size:13px;font-weight:600;color:var(--mute)}
+.seg{display:flex;gap:4px;flex-wrap:wrap}
+.seg button{flex:1 1 0;min-width:44px;min-height:40px;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:8px;font:700 15px Inter,sans-serif;cursor:pointer}
+.seg.rel button{font-size:13px;font-weight:600;min-width:90px}
+.seg button:focus-visible{outline:3px solid #e2b23c;outline-offset:1px}
+.seg button[aria-pressed=true]{background:var(--olive);color:#fff;border-color:var(--olive)}
+.seg.rel button[aria-pressed=true]{background:#e2b23c;color:#16180f;border-color:#e2b23c}
+.dxsum{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr));gap:12px}
+.dxsum>div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.dxsum b{display:block;font:800 clamp(26px,3vw,34px)/1.1 Archivo,sans-serif;white-space:nowrap}
+.dxsum span{font-size:14px;color:var(--mute)}
+.dbar{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr) 4.5em;gap:10px;align-items:center;margin:8px 0;font-size:15px}
+.dbar i{display:block;height:20px;border-radius:4px;background:var(--barS);position:relative;overflow:hidden}
+.dbar i em{position:absolute;inset:0 auto 0 0;background:var(--bar);border-radius:0 4px 4px 0}
+.dbar span{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+@media(max-width:560px){.dbar{grid-template-columns:minmax(0,1fr) 4.5em}.dbar i{grid-column:1/-1;grid-row:2}}
+.mx{display:grid;grid-template-columns:5.5em repeat(3,minmax(0,1fr));gap:4px;margin-top:12px}
+.mx .h{font:700 14px Inter,sans-serif;text-align:center;padding:8px 4px;color:var(--mute)}
+.mx .rl{display:flex;flex-direction:column;justify-content:center;align-items:center;font:800 20px Archivo,sans-serif}
+.mx .rl small{font:600 11px Inter,sans-serif;color:var(--mute);text-align:center}
+.mx .cell{min-height:78px;border-radius:8px;padding:8px;display:flex;flex-wrap:wrap;gap:6px;align-content:flex-start;position:relative}
+.mx .cell::after{content:attr(data-z);position:absolute;right:8px;bottom:6px;font-size:11px;font-weight:700;opacity:.75}
+.z1{background:#f3c9c3;color:#7a1f16}.z2{background:#f6e2b3;color:#6b4c00}.z3{background:#d6ead9;color:#1d5a35}.z4{background:#e4e6ea;color:#4a5160}
+.dot2{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font:800 14px Archivo,sans-serif;color:#fff;background:var(--olive);border:2px solid #fff;flex:none}
+.z1 .dot2{background:#a3342a}.z2 .dot2{background:#9a6b00}.z3 .dot2{background:#2f7d4f}.z4 .dot2{background:#6a7282}
+.mxwrap{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:24px;align-items:start}
+@media(max-width:900px){.mxwrap{grid-template-columns:minmax(0,1fr)}}
+.axis{font-size:13px;color:var(--mute);margin-top:8px}
+.plist{margin:0;padding:0;list-style:none}
+.plist li{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
+.plist .tag2{font-size:12px;font-weight:700;padding:3px 8px;border-radius:99px;white-space:nowrap}
+.pend{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:10px;font-size:14px;color:var(--mute)}
+.pend .dot2{width:28px;height:28px;font-size:12px;background:#9ea08c;text-decoration:none}
+.recs{display:grid;gap:10px}
+.rec{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.rec b{display:block;font-family:Archivo,sans-serif}.rec p{margin:4px 0 0;font-size:15px}
+.rec small{display:block;font-size:12px;color:var(--mute);margin-top:4px}
+.empty{padding:16px;border:2px dashed var(--line);border-radius:12px;color:var(--mute)}
+#printarea{display:none}
+@media print{body{padding:0!important;background:#fff!important;color:#000}body>*:not(#printarea){display:none!important}#printarea{display:block!important}}
+body.locked>*:not(#gate){display:none!important}
+body.locked{padding-left:0!important;overflow:hidden}
+#gate{position:fixed;inset:0;z-index:50;display:grid;place-items:center;padding:24px;background:radial-gradient(120% 90% at 20% 10%,#1d3e6e 0%,#0f2747 55%,#091a32 100%);color:#eef2f8;overflow:auto}
+body:not(.locked) #gate{display:none}
+.gcard{width:min(460px,100%);text-align:center;display:grid;gap:18px;justify-items:center}
+.gcard img{width:min(300px,80%);height:auto;border-radius:10px;box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.gcard h1{font-size:clamp(28px,5vw,40px);margin:6px 0 0;color:#fff}
+.gcard p{margin:0;color:#c9d4e6;font-size:16px}
+.gline{width:80px;height:3px;background:#c9a227;border-radius:2px}
+.gform{display:grid;gap:10px;width:100%;margin-top:6px}
+.gform label{font-size:14px;color:#c9d4e6;text-align:left}
+.gform input{font:16px Inter,sans-serif;padding:14px 16px;border-radius:10px;border:1px solid #4a6390;background:#0b1f3b;color:#fff;width:100%}
+.gform input:focus-visible{outline:3px solid #c9a227;outline-offset:1px}
+.gform button{min-height:48px;border:0;border-radius:999px;background:#c9a227;color:#10203a;font:700 16px Inter,sans-serif;cursor:pointer}
+.gform button:hover,.gform button:focus-visible{background:#e0b93a;outline:3px solid #fff;outline-offset:2px}
+.gerr{min-height:1.4em;color:#ffb3a6;font-size:14px;margin:0}
+.gfoot{font-size:13px;color:#8fa1bf}
+@media(prefers-reduced-motion:no-preference){.gcard{animation:gin .6s ease-out}@keyframes gin{from{opacity:0;transform:translateY(12px)}}}
+</style>
+</head>
+<body class="locked">
+<div id="gate" role="dialog" aria-modal="true" aria-labelledby="gtitle">
+<div class="gcard">
+<img src="data:image/png;base64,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" alt="KWAKU-Rediscovered logo">
+<div class="gline"></div>
+<h1 id="gtitle">Military Retention Best Practices</h1>
+<p>Worldwide research briefing and KWAKU Retention Diagnostic, prepared for KWAKU Rediscovered.</p>
+<form class="gform" id="gform" autocomplete="off">
+<label for="gpw">Password</label>
+<input id="gpw" type="password" autocomplete="current-password" required>
+<button type="submit">Enter</button>
+<p class="gerr" id="gerr" aria-live="polite"></p>
+</form>
+<p class="gfoot">Confidential working document · Veteran-owned · Baltimore, MD</p>
+</div>
+</div>
+<script>
+{const H='0944c74c5604b12b8dabbd7596b2dc2666e48fa437f455b6b1c9e1a4ba8e8258';
+try{if(sessionStorage.getItem('kwaku-rdx-ok')===H)document.body.classList.remove('locked')}catch(e){}
+async function sha(t){if(crypto.subtle){const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(t));return [...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('')}return ''}
+const f=document.getElementById('gform'),i=document.getElementById('gpw'),er=document.getElementById('gerr');
+if(document.body.classList.contains('locked'))setTimeout(()=>i.focus(),50);
+f.addEventListener('submit',async e=>{e.preventDefault();if(await sha(i.value.trim())===H){try{sessionStorage.setItem('kwaku-rdx-ok',H)}catch(x){}document.body.classList.remove('locked');er.textContent='';if(!location.hash)scrollTo(0,0)}else{er.textContent='That password is not correct. Try again.';i.select()}});}
+</script>
+
+<nav class="scroll" id="nav">
+<span class="navt">Retention programs</span>
+<div class="grp gmain"><a class="dxlink" href="#diag">Retention diagnostic →</a>
+<a href="#top">Summary</a>
+<a href="#docs">The two source documents</a>
+<a href="#stages">Where people leave</a>
+<a href="#world">Country scan</a>
+<a href="#money">Do bonuses work?</a>
+<a href="#matrix">Practice matrix</a>
+<a href="#records">Records retention lessons</a>
+<a href="#playbook">Ten-point playbook</a>
+<a href="#kwaku">What it means for KWAKU</a>
+<a href="#sources">Sources</a></div>
+<div class="grp gdx"><a class="back" href="#top">← Retention research</a><a href="#diag">Overview</a><a href="#dx-d1">Pay and incentives</a><a href="#dx-d2">Career and development</a><a href="#dx-d3">Family and quality of life</a><a href="#dx-d4">Leadership and management</a><a href="#dx-results">Scores</a><a href="#dx-matrix">Priority matrix</a></div>
+</nav>
+<div id="mainview">
+
+<header class="band hero" id="top">
+<div class="wrap heroGrid">
+<div>
+<p class="note">Research briefing · December 2026 · prepared for KWAKU Rediscovered</p>
+<h1>Money buys the next contract. Leaders, families and careers buy the career.</h1>
+<p class="lede">Armed forces that turned retention around in 2024–2026 (US Army, Australia, the UK, Germany) paired targeted cash with fixes to family life, assignments and career paths. That is the same lesson the 2002 Sirota study found in industry: who you are explains 41% of turnover, but how you are managed explains a further 22%, and it is the part a leader can change.</p>
+<a class="dxcta" href="#diag">Score your unit: open the Retention Diagnostic →</a>
+</div>
+<figure>
+<div class="levh"><b></b><div class="row"><span>First term (0–4 yrs)</span><span>Mid-career (5–12)</span><span>Senior / pension-near</span></div></div>
+<div class="levers" id="levers"></div>
+<figcaption class="note" style="margin-top:10px">Retention levers by career stage. Gold marks where the 2024–2026 evidence shows the lever working hardest.</figcaption>
+</figure>
+</div>
+<div class="wrap figs">
+<div><b>110%</b><span>US Army FY2025 retention: 60,492 kept vs a 54,800 goal</span></div>
+<div><b>7.4%</b><span>Australian Defence Force separation rate, lowest in 15 years</span></div>
+<div><b>82%</b><span>uptake of Australia's A$40,000 retention incentive</span></div>
+<div><b>−8.9%</b><span>UK forces outflow in 2025; intake beat outflow for the first time since 2021</span></div>
+<div><b>8,500</b><span>German soldiers persuaded to extend in 2025 (+6%)</span></div>
+<div><b>63%</b><span>of civilian quits are preventable (Work Institute 2025)</span></div>
+</div>
+</header>
+
+<section class="band" id="docs">
+<div class="wrap">
+<h2>The two source documents point at management, not just pay</h2>
+<p>The Sirota study (for the Corporate Leadership Council, 2002) linked employee survey answers in 52 business units to their actual turnover. The second document is about keeping <em>records</em>, not people; its useful contribution is how to run a single program across many countries, covered <a href="#records">below</a>.</p>
+<div class="grid2">
+<div class="panel">
+<h3>What explains differences in turnover between units</h3>
+<div class="stackbar" role="img" aria-label="Demographics 41%, eight management drivers 22%, other factors 37%">
+<div style="flex:41;background:#5d6935">41%</div><div style="flex:22;background:#b8860b">22%</div><div style="flex:37;background:#8a8c78">37%</div>
+</div>
+<div class="lg"><span style="--c:#5d6935">Demographics (tenure, job type)</span><span style="--c:#b8860b">8 management drivers</span><span style="--c:#8a8c78">Other (local economy, competitors)</span></div>
+<p class="note" style="margin-top:10px">Source: Sirota Consulting, "Employee Retention and Attrition", Sept 2002, slides 10 and 22.</p>
+</div>
+<div class="panel">
+<h3>Share of workers who intend to leave within five years</h3>
+<div class="bars" id="intent"></div>
+<p class="note">Government workers (36%) are among the least likely to plan an exit, yet uniformed services lose people at fixed decision points (end of contract), so the intent turns into exits all at once.</p>
+</div>
+</div>
+<h3 style="margin-top:28px">The eight drivers Sirota found, and their military equivalent</h3>
+<div class="scrollx">
+<table>
+<thead><tr><th>Sirota driver (2002)</th><th style="text-align:left">Military equivalent today</th><th style="text-align:left">Who is acting on it</th></tr></thead>
+<tbody id="drivers"></tbody>
+</table>
+</div>
+</div>
+</section>
+
+<section class="band alt" id="stages">
+<div class="wrap">
+<h2>People leave at four predictable points, and each needs a different lever</h2>
+<p>Every force reviewed reports the same pattern: a spike in the first months, a decision point at the end of the first contract, a family-driven exit in mid-career and a pension-driven exit late. Canada's 2025 evaluation names the causes for each stage.</p>
+<div class="life" id="life"></div>
+<p class="note" style="margin-top:10px">Red bars show relative exit risk, judged from the sources (Bundeswehr 2025, CAF evaluation 2025, Work Institute 2025, UK AFCAS). They are a qualitative scale, not a measured rate.</p>
+</div>
+</section>
+
+<section class="band" id="world">
+<div class="wrap">
+<h2>Eight forces, eight approaches: what they do and what it achieved</h2>
+<div class="grid3" id="cards"></div>
+</div>
+</section>
+
+<section class="band alt" id="money">
+<div class="wrap">
+<h2>Bonuses work best when narrow, tied to a term and aimed at shortages</h2>
+<div class="grid2">
+<div class="panel">
+<h3>US Army retention, fiscal year 2025</h3>
+<div class="bars" id="army"></div>
+<p class="note">Army.mil, Oct 2025. FY2026 adds the Quality Tiered Incentive: soldiers ranked against peers on fitness, technical skill and command assessment; top tiers get larger bonuses, and longer contracts are favoured over short extensions.</p>
+</div>
+<div class="panel">
+<h3>Cost to buy one extra year of service with a first-term reenlistment bonus</h3>
+<div class="bars" id="rand"></div>
+<p class="note">RAND research brief RB-9539 (US data, 2009 dollars). Bonuses were cheaper than across-the-board pay raises for the same effect.</p>
+</div>
+<div class="panel">
+<h3>UK base pay rises, three years running above inflation</h3>
+<div class="bars" id="ukpay"></div>
+<p class="note">14.1% cumulative since April 2024. Pay alone did not fix morale: satisfaction with service life is still only 45%. UK gov, June 2026.</p>
+</div>
+<div class="panel">
+<h3>Size of a single retention payment</h3>
+<div class="bars" id="bonus"></div>
+<p class="note">Headline maximums converted to approximate US dollars (A$50k, A$40k, NZ$10k). Australia's bonus requires three more years; the USAF aviation bonus pays up to $50,000 a year over 3 to 12 years.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="band" id="matrix">
+<div class="wrap">
+<h2>The practices that recur across countries</h2>
+<p>A dot means the practice is documented in the 2024–2026 sources used here. Gold marks the practice the country is best known for. A blank means it was not found in these sources, not that it does not exist.</p>
+<div class="scrollx"><table id="mx"></table></div>
+</div>
+</section>
+
+<section class="band alt" id="records">
+<div class="wrap">
+<h2>What a records retention program teaches about running a people retention program</h2>
+<p>The General Counsel Roundtable brief (Corporate Executive Board, Nov 2002) studies four multinationals. Its subject is document retention, but its program design carries over directly to a worldwide talent retention program, and personnel records are where retention data lives.</p>
+<div class="flow"><span>Preliminary investigation</span><i>›</i><span>Analyse activities</span><i>›</i><span>Identify requirements</span><i>›</i><span>Assess existing systems</span><i>›</i><span>Choose strategies</span><i>›</i><span>Design</span><i>›</i><span>Implement</span><i>›</i><span>Post-implementation review</span></div>
+<p class="note">The eight-step design method in the brief, taken from ISO 15489 (2001).</p>
+<div class="grid3" id="rec"></div>
+</div>
+</section>
+
+<section class="band" id="playbook">
+<div class="wrap">
+<h2>Ten best practices for a military retention program</h2>
+<div class="pb" id="pb"></div>
+</div>
+</section>
+
+<section class="band hero" id="kwaku">
+<div class="wrap">
+<h2>What it means for KWAKU</h2>
+<div class="grid2">
+<div>
+<p class="lede">Sirota's core method, linking what people say in surveys to whether they actually leave, is exactly what most forces still lack. Canada's evaluator found no way to share what works between units, and the UK collects AFCAS data every year while morale stays low. A firm that can turn survey and personnel records into unit-level retention drivers and action plans fills that gap.</p>
+<p>This fits the human-capital and research tasks KWAKU is weighing under the Army HR Solutions GEN VI vehicle.</p>
+<a class="dxcta" href="#diag">Open the KWAKU Retention Diagnostic →</a>
+</div>
+<div class="card" style="background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.18);color:#f3f1e4">
+<h3>Possible service lines</h3>
+<ul>
+<li><b>Retention driver analytics:</b> survey-to-separation linkage by unit, MOS and career stage (the Sirota method, updated).</li>
+<li><b>Stay and exit interview programs</b> for career counselors and command teams.</li>
+<li><b>Incentive targeting studies:</b> which MOS and year groups a bonus dollar actually keeps.</li>
+<li><b>Leader toolkits</b> for the drivers commanders control: input, fair selection, manageable priorities, quarterly goal reviews.</li>
+<li><b>Family and spouse employment program evaluation.</b></li>
+<li><b>Retention records governance:</b> what personnel data to keep, where, and for how long.</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<section class="band src" id="sources">
+<div class="wrap">
+<h2>Sources</h2>
+<ol id="srcs"></ol>
+<p class="note">Attached documents: Sirota Consulting, "Employee Retention and Attrition: Measures Related to Employee Turnover", Corporate Leadership Council, Sept 2002; General Counsel Roundtable, "Management of Worldwide Records Retention Programs", Corporate Executive Board, Nov 2002. Web sources read 14 Dec 2026.</p>
+</div>
+</section>
+</div>
+<div id="dxview">
+<header class="band dxhero" id="diag">
+<div class="wrap">
+<div class="kwtop"><img src="data:image/png;base64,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" alt="KWAKU-Rediscovered logo" class="kwlogo"><a class="backbtn" href="#top">← Back to the retention research</a></div>
+<h1>KWAKU Retention Diagnostic: score 20 parts of a military retention program and see where to act first</h1>
+<p class="lede">A self-assessment for a military unit, command or service, built from the eight Sirota retention drivers and the practices that worked for the US, UK, Canadian, Australian, New Zealand, German, Israeli and Singapore forces in 2024–2026. Rate each item from 1 to 5 and say how relevant it is to your mission. The priority matrix updates as you go: key priorities are items with low scores and high relevance.</p>
+<div class="scale"><span><b>5</b> We are outstanding at this</span><span><b>4</b> We are good at this</span><span><b>3</b> We are okay at this</span><span><b>2</b> We are not good at this</span><span><b>1</b> We are awful at this</span></div>
+<div class="dxmeta">
+<div class="dxfields">
+<label>Organization<input data-k="org" type="text" placeholder="e.g. U.S. Army Human Resources Command" autocomplete="off"></label>
+<label>Unit or division<input data-k="div" type="text" placeholder="e.g. 3rd Infantry Division" autocomplete="off"></label>
+<label>Project Leader<input data-k="lead" type="text" placeholder="Name and title" autocomplete="off"></label>
+<label>Project ID<input data-k="pid" type="text" placeholder="e.g. KR-RET-2027-01" autocomplete="off"></label>
+</div>
+<button class="dxbtn prbtn" type="button">Print priorities and recommendations</button>
+<button class="dxbtn" type="button" id="dxcopy">Copy results</button>
+<button class="dxbtn" type="button" id="dxreset">Clear all scores</button>
+<span id="dxmsg" class="note" style="color:#dcdac9" aria-live="polite"></span>
+</div>
+</div>
+</header>
+<section class="band" id="dx-items">
+<div class="wrap" id="dxdomains"></div>
+</section>
+<section class="band alt" id="dx-results">
+<div class="wrap">
+<h2>Scores</h2>
+<div class="dxsum" id="dxsum"></div>
+<div id="dxbars" style="margin-top:18px"></div>
+</div>
+</section>
+<section class="band" id="dx-matrix">
+<div class="wrap">
+<h2>Priority matrix</h2>
+<p>Each numbered circle is one item, placed by its score (rows) and relevance (columns). Act first on the red zone: weak scores on things that matter most.</p>
+<div class="mxwrap">
+<div><div class="mx" id="dxmx" role="img" aria-label="Priority matrix of scores against relevance"></div>
+<p class="axis">Rows: score from 1 (awful) to 5 (outstanding). Columns: relevance, from most to least.</p>
+<div class="pend" id="pend"></div></div>
+<div><h3>Ranked priorities</h3><ol class="plist" id="plist"></ol></div>
+</div>
+<h3 style="margin-top:32px">Recommendations</h3>
+<p>Suggested actions for every item in the red (key priority) and amber (improve) zones, most urgent first, with the force or study where the practice comes from.</p>
+<div id="recs" class="recs"></div>
+<div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:18px"><button class="dxbtn dark3 prbtn" type="button">Print priorities and recommendations</button><span class="note" id="prmsg" aria-live="polite"></span></div>
+<a class="backbtn dark2" href="#top">← Back to the retention research</a>
+<p class="note" style="margin-top:20px">Built from Sirota Consulting, "Employee Retention and Attrition" (2002) and the 2024–2026 military sources listed in the research. Scores are saved only in this browser.</p>
+</div>
+</section>
+</div>
+
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s);
+const bars=(id,rows,max,fmt)=>{$(id).innerHTML=rows.map(r=>`<div class="br${r[2]?' hl':''}"><span>${r[0]}</span><div class="t"><i style="width:${(r[1]/max*100).toFixed(1)}%"></i></div><em>${fmt?fmt(r[1]):r[1]}</em></div>`).join('')};
+
+const L=[
+["Money",["Enlistment-to-first-term bonus","Targeted retention bonus for shortage trades","Pension and savings plan design"],[0,1,0]],
+["Career",["Training without delays; fast first posting","Assignment choice, reclassification, stabilisation","Late-career roles, reserve transfer"],[1,1,0]],
+["Family",["Housing and pay that covers living costs","Spouse jobs, childcare, fewer moves","Location stability"],[0,1,0]],
+["Leadership",["Respect, onboarding, a good first boss","Input on changes, fair selection, goal reviews","Recognition; meaningful senior roles"],[1,0,0]]
+];
+$('levers').innerHTML=L.map(l=>`<div class="lev"><b>${l[0]}</b><div class="row">${l[1].map((x,i)=>`<span class="${l[2][i]?'hot':''}">${x}</span>`).join('')}</div></div>`).join('');
+
+bars('intent',[["East Asia",58],["Retail",56],["Oil, gas, mining",53],["Europe",48],["North America",45],["Financial services",43],["Latin America",42],["Government",36,1],["Pharmaceuticals",34]],60,v=>v+'%');
+
+const D=[
+["Management acts on employee suggestions","Units ask soldiers for input before changes; survey results acted on","UK (AFCAS annual survey); Canada (unit-led retention activities)"],
+["Training and development to advance","Training without delays; schools and qualifications on schedule","Canada (training delays drive early exits); US Army (reclassification into priority jobs)"],
+["Fair consideration for other jobs","Assignment choice, reclassification, transparent boards","US Army (5 reenlistment options, station of choice); Canada (Transition Group kept 518)"],
+["Pay vs. what I could earn elsewhere","Targeted bonuses and above-inflation base pay","UK (+14.1% since 2024); Australia (A$50k then A$40k); USAF (up to $600k)"],
+["A key colleague left in the last year","Exits are contagious; protect critical teams and leaders","Israel (command candidate pool 500 vs 800 needed)"],
+["Priorities change too often","Predictable deployments and rotations","UK (time away from home is a top exit reason)"],
+["Organisation is getting more competitive","Visible modernisation, growth and mission purpose","Germany (largest force in 12 years); Australia (largest in 25 years)"],
+["Work-life issues improving","Housing, childcare, spouse employment, fewer moves","UK (36,000 homes renewed, £6,000 childcare); US (spouse Career Accelerator); Israel (housing, relocation grants)"]
+];
+$('drivers').innerHTML=D.map(d=>`<tr><td>${d[0]}</td><td style="text-align:left">${d[1]}</td><td style="text-align:left">${d[2]}</td></tr>`).join('');
+
+const S=[
+["Entry and first months",5,"Training delays, culture shock, the job not matching the advert.","About 25% of young German volunteers leave in their first six months; up to 40% of civilian turnover is in year one.",["Realistic job preview","Fix training pipeline delays","Mentor or buddy for each recruit","First boss trained to onboard"]],
+["End of first contract",4,"First real choice to stay or go; civilian offers arrive.","US Army reenlistment probability would drop from 39% to 35% without bonuses (RAND).",["Targeted, term-linked bonus","Choice of station, training or job","Talk to a career counselor early","Longer contracts rewarded"]],
+["Mid-career (5–12 years)",4,"Relocations, family strain, spouse career, institutional dissatisfaction.","Family impact and civilian jobs are the top UK exit reasons (AFCAS).",["Fewer and better planned moves","Spouse employment and childcare","Housing quality","Performance-tiered incentives"]],
+["Senior and pension-eligible",3,"Pension point reached; few reasons designed to stay.","Canada found few strategies aimed at pension-eligible members.",["Late-career roles and flexibility","Savings plans that reward staying","Reserve and part-time paths","Use their experience as mentors"]]
+];
+$('life').innerHTML=S.map(s=>`<div class="st"><h3>${s[0]}</h3><div class="risk" aria-label="risk ${s[1]} of 5">${[1,2,3,4,5].map(i=>`<i class="${i<=s[1]?'on':''}"></i>`).join('')}</div><div class="why">${s[2]}</div><p style="font-size:14px;font-weight:600">${s[3]}</p><ul>${s[4].map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('');
+
+const C=[
+["United States","Army, Air Force, DoD",[["110%","Army FY25 goal met"],["$600k","USAF max aviation bonus"]],"The Army beat its FY2025 goal by more than 5,600 soldiers and now pays bonuses by performance tier (QTI) and by priority job. Five reenlistment options let soldiers choose station, training or an overseas tour. The Air Force pays aviators up to $50,000 a year for 3 to 12 years. DoD made the Military Spouse Career Accelerator permanent: 86% of fellows got job offers, in a group with spouse unemployment above 20%.","Pay for performance and scarcity, not for everyone; give soldiers choices."],
+["United Kingdom","Royal Navy, Army, RAF",[["−8.9%","outflow, 2025"],["45%","satisfied with service life"]],"Three above-inflation raises (6%, 4.5%, 3.6%), a submarine retention payment for specific year groups, 36,000 family homes being renewed and up to £6,000 per child for childcare. The annual AFCAS survey names family impact, civilian jobs and pay as the main reasons to leave.","Pay stopped the bleeding; morale needs housing, family and predictability too."],
+["Canada","Canadian Armed Forces",[["518","kept via Transition Group"],["2022","Retention Strategy"]],"The 2022 Retention Strategy targets commitment, satisfaction and work-life balance. The 2025 evaluation found early exits caused by training delays, middle exits by relocations, almost nothing for pension-eligible members, and that the strategy stalled when its program office lost funding.","A strategy needs an owner, a budget and a way to share what works between units."],
+["Australia","Australian Defence Force",[["7.4%","separation rate"],["82%","bonus uptake"]],"A one-off A$50,000 bonus (Jan 2024) for three more years of service had about 85% uptake. Since July 2025 two A$40,000 incentives have run, with 5,148 acceptances by July 2026. The force is now its largest in 25 years with the lowest separations in 15.","A large, simple, term-linked offer at a known decision point can move a whole force."],
+["New Zealand","NZ Defence Force",[["NZ$10k","per person, 2 tranches"],["NZ$90m","pay uplift, 4 yrs"]],"Facing historically high attrition that sidelined three patrol ships, Cabinet approved a NZ$10,000 payment for critical ranks and trades, split into two NZ$5,000 tranches, plus NZ$90 million to bring pay closer to market.","Split payments keep people through the second tranche; fix the pay gap behind the bonus."],
+["Germany","Bundeswehr",[["8,500","extended service"],["25%","leave in first 6 months"]],"2025 brought the largest force in 12 years (about 184,200) and 8,500 soldiers who agreed to serve longer than planned, up 6%. Early dropout stays high at about 25%. New Military Service law took effect January 2026.","Persuading people to extend is cheaper than replacing them; early attrition is the next frontier."],
+["Israel","Israel Defense Forces",[["+26%","career pay in 3 yrs"],["500","command candidates vs 800 needed"]],"Three years of war have strained career officers and families. Measures include three raises, rent and home-purchase help, relocation grants, childcare support, a support fund and neighbourhoods built for career families.","When families carry the load, family support is retention policy."],
+["Singapore","Singapore Armed Forces",[["+40%","SAVER benefits, new officers"],["~3 yrs","of salary saved at exit"]],"The Enhanced SAVER plan (July 2025) pays cash bonuses at early career milestones to help with marriage and housing, moves officers to full CPF contributions and grows a retirement sum for the second career. A matching Enhanced Premium plan covers warrant officers and specialists.","Design the whole career's money, including life after service."]
+];
+$('cards').innerHTML=C.map(c=>`<div class="card cc"><h3>${c[0]}<small>${c[1]}</small></h3><div class="kpi">${c[2].map(k=>`<div><b>${k[0]}</b><span>${k[1]}</span></div>`).join('')}</div><p>${c[3]}</p><div class="lesson"><b>Lesson:</b> ${c[4]}</div></div>`).join('');
+
+bars('army',[["Goal",54800],["Retained",60492,1],["Moved to Reserve",6733]],62000,v=>v.toLocaleString('en-US'));
+bars('rand',[["Marine Corps",17000],["Army",24900,1],["Navy",28000],["Air Force",70200]],72000,v=>'$'+(v/1000).toFixed(1)+'k');
+bars('ukpay',[["April 2024",6],["April 2025",4.5],["April 2026",3.6,1]],6.5,v=>v+'%');
+bars('bonus',[["USAF aviators (12 yrs)",600000,1],["Australia 2024",50000*0.66],["Australia 2025",40000*0.66],["New Zealand",10000*0.59]],600000,v=>'$'+Math.round(v/1000)+'k');
+
+const P=["Targeted bonus","Performance-tiered pay","Base pay raise","Family and housing","Spouse jobs, childcare","Job and station choice","Pension or savings redesign","Attitude survey","Formal strategy or office"];
+const M=[
+["United States",[2,2,0,0,1,1,0,0,0]],
+["United Kingdom",[1,0,2,1,1,0,0,1,0]],
+["Canada",[0,0,0,0,0,1,0,0,2]],
+["Australia",[2,0,0,1,0,0,0,0,1]],
+["New Zealand",[2,0,1,0,0,0,0,0,0]],
+["Germany",[0,0,0,0,0,0,0,0,1]],
+["Israel",[0,0,1,2,1,0,0,0,0]],
+["Singapore",[1,0,0,0,0,0,2,0,0]]
+];
+$('mx').innerHTML=`<thead><tr><th>Country</th>${P.map(p=>`<th>${p}</th>`).join('')}</tr></thead><tbody>${M.map(m=>`<tr><td><b>${m[0]}</b></td>${m[1].map((v,i)=>`<td>${v?`<span class="dot${v==2?' s':''}" role="img" aria-label="${P[i]}${v==2?', signature practice':''}"></span>`:''}</td>`).join('')}</tr>`).join('')}</tbody>`;
+
+const R=[
+["Senior ownership","Policy is adopted at the top (CEO or general counsel) with an advisory group of business units, IT, audit and legal.","Retention needs a named senior owner and a cross-functional board, the piece Canada lost when its office was defunded."],
+["One policy, local schedules","A central policy applies everywhere, with country schedules where local law differs.","One retention framework for the force, with bonus and benefit menus set by service, trade and location."],
+["Classify by function, not item","No company kept schedules per document; they grouped by business function.","Segment people by job family and career stage, not one-off cases."],
+["Vital records protected","Records critical to operations are identified through risk analysis.","Identify critical skills and key people whose exit would hurt readiness (Sirota's 'key colleague left')."],
+["Monitor compliance","Site visits, audit reports and regular review; compliance was still immature at 3 of 4 companies.","Track retention by unit every quarter and audit whether leaders act on survey results."],
+["Train everyone","Every profiled company relied on employee education to make the policy work.","Train commanders and career counselors on the drivers they control."]
+];
+$('rec').innerHTML=R.map(r=>`<div class="card"><h3>${r[0]}</h3><p style="font-size:14px"><b>In the brief:</b> ${r[1]}</p><div class="lesson"><b>For people retention:</b> ${r[2]}</div></div>`).join('');
+
+const B=[
+["Measure drivers, not just exits","Link survey answers to real separations by unit, the way Sirota did, so money goes where it changes behaviour.","Sirota 2002; UK AFCAS"],
+["Target money at shortages and decision points","Pay by job scarcity, performance and term length instead of flat bonuses for all.","US Army QTI 2026; USAF FY26; RAND"],
+["Make the offer simple and big enough to notice","A single clear amount at the end of a contract drew 82–85% uptake in Australia.","ADF 2024–2026"],
+["Fix the first six months","Remove training delays and assign a good first leader; early exits are the largest single loss.","Bundeswehr 2025; CAF evaluation 2025"],
+["Give soldiers choices","Station, training, overseas tour or a new job keep people who would leave for a change.","US Army reenlistment options"],
+["Treat the family as part of the force","Housing, childcare, spouse employment and fewer moves address the top reason people leave mid-career.","UK 2026; DoD Career Accelerator; IDF"],
+["Keep base pay competitive","Bonuses fail if basic pay trails civilian work; the UK and New Zealand both had to fix the base first.","UK AFPRB; NZDF 2022"],
+["Design for the whole career and after","Savings and transition plans that reward staying and prepare the next career.","Singapore Enhanced SAVER"],
+["Give leaders the drivers they control","Ask for input before changes, select fairly, keep priorities stable, review goals quarterly.","Sirota 2002"],
+["Run it as a program with an owner","Senior sponsor, budget, common policy with local variation, quarterly monitoring and a place to share what works.","CAF evaluation 2025; GC Roundtable 2002"]
+];
+$('pb').innerHTML=B.map(b=>`<div class="card"><h3>${b[0]}</h3><p>${b[1]}</p><div class="src">${b[2]}</div></div>`).join('');
+
+const SR=[
+["Army ends fiscal year on retention high (army.mil, 2025)","https://www.army.mil/article/289309"],
+["Army updates retention program for 2026 (army.mil)","https://www.army.mil/article/291324"],
+["Air Force announces FY26 aviation bonus (af.mil)","https://www.af.mil/News/Article-Display/Article/4454778/air-force-announces-fy26-aviation-bonus/"],
+["Air Force offering bonuses up to $600K (Air & Space Forces)","https://www.airandspaceforces.com/air-force-aviation-bonus-fy-26-600k"],
+["Military spouse fellowship expanding (Military Times, 2025)","https://www.militarytimes.com/pay-benefits/mil-money/2025/08/27/military-spouse-paid-fellowship-program-expanding-with-more-money/"],
+["Do bonuses affect enlistment and reenlistment? (RAND RB-9539)","https://www.rand.org/pubs/research_briefs/RB9539.html"],
+["Armed Forces workforce, written statement (UK Parliament, 9 June 2026)","https://parallelparliament.co.uk/debate/2026-06-09/commons/written-statements/armed-forces-workforce"],
+["Armed Forces Continuous Attitude Survey 2025 (UK MOD)","https://assets.publishing.service.gov.uk/media/682af52a50dbd3ce8372ab83/Armed_Forces_Continuous_Attitude_Survey_2025_main_report.pdf"],
+["Top reasons for armed forces departures (UK Defence Journal)","https://ukdefencejournal.org.uk/top-reasons-for-armed-forces-departures-highlighted/"],
+["Evaluation of CAF Retention, summary (DND Canada, 2025)","https://www.canada.ca/en/department-national-defence/corporate/reports-publications/audit-evaluation/eval-caf-retention-summary.html"],
+["CAF Retention Strategy (DND Canada)","https://www.canada.ca/en/department-national-defence/corporate/reports-publications/caf-retention-strategy.html"],
+["Defence retention bonus proves a big hit (Defence Connect, 2024)","https://www.defenceconnect.com.au/geopolitics-and-policy/13377-defence-retention-bonus-proves-a-big-hit"],
+["Military hits 25-year high as recruits boost numbers (Newcastle Herald, 2026)","https://www.newcastleherald.com.au/story/9350219/military-hits-25-year-high-as-recruits-boost-numbers/"],
+["NZDF retention funding request (NZDF)","https://www.nzdf.mil.nz/assets/Uploads/DocumentLibrary/NZDF-Retention-Funding-Request.pdf"],
+["Personalbilanz 2025: Bundeswehr wuchs (bundeswehr.de)","https://www.bundeswehr.de/de/organisation/personal/personalbilanz-2025-bundeswehr-wuchs-6059472"],
+["IDF faces officer retention crisis (Ynetnews, 2026)","https://www.ynetnews.com/article/sya3z551xl"],
+["Enhanced SAVER plan for SAF officers (MINDEF Singapore)","https://www.mindef.gov.sg/news-and-events/latest-releases/06sept24_nr/"],
+["How preventable is employee turnover? Work Institute 2025 (ASIS)","https://www.asisonline.org/security-management-magazine/latest-news/today-in-security/2025/may/employee-turnover/"]
+];
+$('srcs').innerHTML=SR.map(s=>`<li><a href="${s[1]}">${s[0]}</a></li>`).join('');
+
+const links=[...document.querySelectorAll('#nav a')];
+const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id))}})},{rootMargin:'-30% 0px -60% 0px'});
+document.querySelectorAll('header[id],section[id]').forEach(s=>io.observe(s));
+}
+</script>
+<script>
+{
+const D=[["Pay and incentives",[
+["Competitive base pay","Base pay and allowances keep up with living costs and with what members could earn in similar civilian jobs.","Keep pay within reach of the civilian market before adding bonuses. Benchmark the trades you lose most against local civilian salaries every year, and fix the base where the gap is largest.","UK AFPRB 2024–2026; NZDF 2022; Sirota driver 110"],
+["Targeted retention bonuses","Bonuses go to shortage specialties and critical year groups, and we know which ones a bonus actually keeps.","Rank specialties by shortage and replacement cost, pay bonuses only where they change behaviour, and measure cost per extra year of service retained.","USAF FY26 aviation bonus; RAND RB-9539"],
+["Performance-tiered incentives","Our best performers get larger offers, judged against peers on clear criteria such as fitness, skill and leader assessment.","Introduce a tiered incentive that ranks members against peers of the same rank and specialty, with published criteria and larger offers for top tiers.","US Army Quality Tiered Incentive 2026"],
+["Simple offer at the decision point","A clear, simple offer reaches every member well before the end of each contract.","Make one easy-to-understand offer (amount and term) at the end of each contract, and start the conversation 12 months before the decision date.","ADF continuation bonus (82–85% uptake)"],
+["Savings and pension design","Savings, pension and transition benefits reward staying and prepare members for life after service.","Review whether retirement and savings plans reward mid-career service, add early-career milestone payments, and show members the value of staying in plain numbers.","Singapore Enhanced SAVER 2025; CAF evaluation 2025"]]],
+["Career and development",[
+["Training pipeline without delays","New members start training on time and are not left waiting in holding units.","Track wait time from enlistment to training and between courses, and set a maximum. Fill idle time with useful work and qualifications.","CAF retention evaluation 2025; Sirota driver 017"],
+["Assignment and station choice","Members can choose their station, training or an overseas tour as part of staying.","Offer a menu of reenlistment options (station of choice, stabilization, training, overseas tour) and publish what is available each quarter.","US Army reenlistment options"],
+["Reclassification into priority jobs","Members who want a new specialty can retrain into one the force needs.","Open reclassification paths into shortage specialties, pay for the retraining, and reward strong performers who switch.","US Army FY2026 retention program"],
+["Fair promotion and selection","Members believe the most qualified people are selected and that they will be fairly considered.","Publish selection criteria and board results by group, explain decisions to members who are not selected, and audit outcomes for fairness.","Sirota drivers 105 and 107"],
+["Late-career paths","Members near pension eligibility have roles, flexibility and reserve options that make staying attractive.","Create late-career roles (mentors, instructors, staff), part-time and reserve transfer options, and talk to members two years before pension eligibility.","CAF evaluation 2025; CAF Transition Group"]]],
+["Family and quality of life",[
+["Housing","Family and single housing is of good quality and fairly priced.","Survey housing condition every year, publish a repair plan with dates, and tie housing charges to quality.","UK 36,000 family homes renewal; IDF housing aid"],
+["Spouse employment","Spouses can keep a career through moves, with licensing, fellowships and employer networks.","Join or build spouse fellowship and employer networks, speed up license transfers, and give each spouse a career coach on arrival.","DoD Military Spouse Career Accelerator (86% job offers)"],
+["Childcare","Families can get affordable childcare that matches duty hours.","Map childcare waiting lists at each base, fund extended-hours care and reimburse costs where on-base care is full.","UK childcare up to £6,000 per child; IDF childcare aid"],
+["Fewer and better-planned moves","Relocations are predictable, announced early and limited where possible.","Cut moves that do not serve a career need, give at least six months' notice, and offer stabilization in exchange for longer service.","CAF evaluation 2025; UK AFCAS"],
+["Predictable time away from home","Deployments, exercises and priorities are planned and stable, and do not change at the last minute.","Publish training and deployment calendars a year ahead, protect leave, and track how often plans change in each unit.","UK AFCAS; Sirota drivers 033 and 123"]]],
+["Leadership and retention management",[
+["First six months","New members get a good first leader, a sponsor and a realistic picture of the job, and early dropout is low.","Assign every new member a sponsor, train first-line leaders to onboard, and track exits in the first six months by unit.","Bundeswehr 2025 (25% early dropout); Work Institute 2025"],
+["Members' voice","Leaders ask members for input before changes and act on their suggestions.","Run short pulse surveys after each change, publish what leaders did with the input, and hold commanders accountable for follow-through.","Sirota drivers 006, 026 and 074"],
+["Goal reviews and recognition","Every member reviews goals with their leader at least quarterly and is recognised for good work.","Require quarterly goal and career conversations between members and leaders, and track completion by unit.","Sirota drivers 059 and 008"],
+["Career counselors and stay interviews","Trained career counselors hold stay interviews early, and we run exit interviews with everyone who leaves.","Train career counselors in stay interviews, start them 12 months before each decision point, and code exit reasons so they can be analysed.","US Army career counselors; CAF Transition Group"],
+["Retention analytics and ownership","A named senior owner runs retention as a program, links survey results to actual separations and shares what works between units.","Name a senior owner with a budget, link attitude surveys to separation data by unit and specialty, review quarterly, and keep a shared library of local practices that work.","Sirota 2002; CAF evaluation 2025; GC Roundtable 2002"]]]];
+const Q=[];D.forEach((d,di)=>d[1].forEach(q=>Q.push({d:di,t:q[0],x:q[1],rc:q[2],src:q[3]})));
+const REL=[["vr","Very relevant",3],["r","Relevant",2],["nr","Not relevant",0]];
+const KEY='kwaku-rdx-v1';let st={s:{},r:{}};
+try{const v=JSON.parse(localStorage.getItem(KEY)||'null');if(v&&v.s)st=Object.assign(st,v)}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
+const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+let n=0;
+$('dxdomains').innerHTML=D.map((d,di)=>{const items=d[1].map(()=>{const i=n++,q=Q[i];return `<div class="q" id="q${i+1}"><div class="qh"><span class="qn">${i+1}</span><div><b>${q.t}</b><p>${q.x}</p></div></div>
+<div class="ctl"><span>Score</span><div class="seg sc" role="group" aria-label="Score for item ${i+1}">${[1,2,3,4,5].map(v=>`<button type="button" data-q="${i}" data-s="${v}" aria-pressed="false">${v}</button>`).join('')}</div></div>
+<div class="ctl"><span>Relevance</span><div class="seg rel" role="group" aria-label="Relevance for item ${i+1}">${REL.map(r=>`<button type="button" data-q="${i}" data-r="${r[0]}" aria-pressed="false">${r[1]}</button>`).join('')}</div></div></div>`}).join('');
+ return `<div class="dom" id="dx-d${di+1}"><h3>${d[0]} <small id="dsub${di}"></small></h3><div class="qgrid">${items}</div></div>`}).join('');
+document.querySelectorAll('.dxfields input').forEach(inp=>{const k=inp.dataset.k;inp.value=st[k]||'';inp.addEventListener('input',()=>{st[k]=inp.value;save()})});
+$('dxdomains').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const i=b.dataset.q;
+ if(b.dataset.s){const v=+b.dataset.s;st.s[i]=st.s[i]===v?undefined:v}else{st.r[i]=st.r[i]===b.dataset.r?undefined:b.dataset.r}
+ save();render()});
+const zone=(sc,r)=>r==='nr'?4:r==='vr'?(sc<=2?1:sc===3?2:3):(sc<=2?2:3);
+const ZN={1:'Key priority',2:'Improve',3:'Sustain',4:'Monitor'};
+const rank=()=>Q.map((q,i)=>i).filter(i=>st.s[i]&&st.r[i]&&st.r[i]!=='nr').map(i=>({i,p:(6-st.s[i])*REL.find(r=>r[0]===st.r[i])[2],z:zone(st.s[i],st.r[i])})).sort((a,b)=>b.p-a.p||a.i-b.i);
+function render(){
+ Q.forEach((q,i)=>{const card=$('q'+(i+1));card.querySelectorAll('[data-s]').forEach(b=>b.setAttribute('aria-pressed',st.s[i]==+b.dataset.s));card.querySelectorAll('[data-r]').forEach(b=>b.setAttribute('aria-pressed',st.r[i]===b.dataset.r));card.classList.toggle('done',!!(st.s[i]&&st.r[i]))});
+ const scored=Q.map((q,i)=>st.s[i]).filter(Boolean),tot=scored.reduce((a,b)=>a+b,0);
+ const full=Q.filter((q,i)=>st.s[i]&&st.r[i]).length;
+ const ranked=rank(),keys=ranked.filter(o=>o.z===1).length;
+ $('dxsum').innerHTML=`<div><b>${tot} / 100</b><span>total score (${scored.length} of 20 scored)</span></div><div><b>${scored.length?(tot/scored.length).toFixed(1):'–'}</b><span>average score</span></div><div><b>${full} / 20</b><span>items with score and relevance</span></div><div><b style="color:#c0463a">${keys}</b><span>key priorities found</span></div>`;
+ $('dxbars').innerHTML=D.map((d,di)=>{const idx=Q.map((q,i)=>i).filter(i=>Q[i].d===di),sum=idx.reduce((a,i)=>a+(st.s[i]||0),0),max=idx.length*5;
+  $('dsub'+di).textContent=`${sum} of ${max} points`;
+  return `<div class="dbar"><b>${d[0]}</b><i><em style="width:${(sum/max*100).toFixed(1)}%"></em></i><span>${sum}/${max}</span></div>`}).join('');
+ let h='<div></div>'+REL.map(r=>`<div class="h">${r[1]}</div>`).join('');
+ for(let sc=1;sc<=5;sc++){h+=`<div class="rl">${sc}<small>${['','awful','not good','okay','good','outstanding'][sc]}</small></div>`;
+  REL.forEach(r=>{const z=zone(sc,r[0]);const dots=Q.map((q,i)=>i).filter(i=>st.s[i]===sc&&st.r[i]===r[0]).map(i=>`<span class="dot2" title="${i+1}. ${esc(Q[i].t)}">${i+1}</span>`).join('');h+=`<div class="cell z${z}" data-z="${ZN[z]}">${dots}</div>`})}
+ $('dxmx').innerHTML=h;
+ const pend=Q.map((q,i)=>i).filter(i=>!(st.s[i]&&st.r[i]));
+ $('pend').innerHTML=pend.length?`Not placed yet (needs a score and a relevance): ${pend.map(i=>`<a href="#q${i+1}" class="dot2" title="${esc(Q[i].t)}">${i+1}</a>`).join('')}`:'All 20 items are placed.';
+ const col={1:'#f3c9c3;color:#7a1f16',2:'#f6e2b3;color:#6b4c00',3:'#d6ead9;color:#1d5a35'};
+ const urgent=ranked.filter(o=>o.z<=2);
+ $('recs').innerHTML=urgent.length?urgent.map(o=>`<div class="rec"><span class="dot2" style="background:${o.z===1?'#a3342a':'#9a6b00'}">${o.i+1}</span><div><b>${esc(Q[o.i].t)} · ${ZN[o.z]}</b><p>${Q[o.i].rc}</p><small>Evidence: ${Q[o.i].src}</small></div></div>`).join(''):'<p class="empty">No items in the red or amber zones yet. Score items and set their relevance to see recommendations.</p>';
+ $('plist').innerHTML=ranked.length?ranked.map(o=>`<li><span class="dot2" style="background:${o.z===1?'#a3342a':o.z===2?'#9a6b00':'#2f7d4f'}">${o.i+1}</span><span>${esc(Q[o.i].t)} <span class="note">score ${st.s[o.i]}</span></span><span class="tag2" style="background:${col[o.z]}">${ZN[o.z]}</span></li>`).join(''):'<li class="empty" style="display:block">Score items and set their relevance to see a ranked list here.</li>';
+}
+render();
+const msg=$('dxmsg');
+$('dxreset').addEventListener('click',()=>{if(msg.dataset.arm!=='1'){msg.dataset.arm='1';msg.textContent='Press again to clear every score.';setTimeout(()=>{msg.dataset.arm='';msg.textContent=''},4000);return}
+ st={s:{},r:{},org:st.org,div:st.div,lead:st.lead,pid:st.pid};save();render();msg.dataset.arm='';msg.textContent='Scores cleared.'});
+
+const RCSS=`body{font:12pt/1.45 Arial,Helvetica,sans-serif;color:#111;margin:0;padding:18mm 14mm}h1{font-size:20pt;margin:0 0 4px;color:#3f4a1d}h2{font-size:14pt;color:#3f4a1d;border-bottom:2px solid #3f4a1d;padding-bottom:3px;margin:18px 0 8px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;border-bottom:3px solid #b8860b;padding-bottom:10px;margin-bottom:12px}.top img{height:52px}
+table.meta{border-collapse:collapse;width:100%}table.meta td{border:1px solid #bbb;padding:5px 8px;font-size:11pt}table.meta td:nth-child(odd){background:#eeecdf;font-weight:bold;width:16%}
+.sum{display:flex;gap:10px;margin-top:10px}.sum div{flex:1;border:1px solid #bbb;border-radius:6px;padding:6px 8px}.sum b{display:block;font-size:16pt}
+table.dm{border-collapse:collapse;width:100%}table.dm td{padding:4px 6px;border-bottom:1px solid #ddd;font-size:11pt}.bar{height:12px;background:#ddd;border-radius:3px;overflow:hidden}.bar i{display:block;height:100%;background:#5d6935}
+table.pmx{border-collapse:separate;border-spacing:3px;width:100%;table-layout:fixed}table.pmx th{font-size:10pt}table.pmx td{height:46px;vertical-align:top;border-radius:4px;padding:4px;font-size:9pt}
+table.pmx td.r{width:13%;text-align:center;font-weight:bold;font-size:13pt;vertical-align:middle}
+.z1{background:#f3c9c3}.z2{background:#f6e2b3}.z3{background:#d6ead9}.z4{background:#e4e6ea}
+.d{display:inline-block;width:22px;height:22px;line-height:22px;border-radius:50%;text-align:center;color:#fff;font-weight:bold;font-size:9pt;margin:1px;background:#3f4a1d}
+.z1 .d,.d.z1{background:#a3342a}.z2 .d,.d.z2{background:#9a6b00}.z3 .d,.d.z3{background:#2f7d4f}.z4 .d{background:#6a7282}
+.lab{font-size:8pt;font-weight:bold;opacity:.7;float:right}
+ol.rk{margin:0;padding-left:0;list-style:none}ol.rk li{padding:4px 0;border-bottom:1px solid #ddd}
+.rc{break-inside:avoid;padding:6px 0;border-bottom:1px solid #ddd}.rc b{color:#3f4a1d}.rc small{color:#555}
+.foot{margin-top:16px;font-size:9pt;color:#555}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}@page{margin:0}`;
+function reportBody(){
+ const logo=document.querySelector('#dxview .kwlogo').src;const today=new Date().toLocaleDateString('en-US',{year:'numeric',month:'long',day:'numeric'});
+ const ranked=rank();const tot=Q.reduce((a,q,i)=>a+(st.s[i]||0),0),cnt=Q.filter((q,i)=>st.s[i]).length;
+ let mx='<table class="pmx"><tr><th></th>'+REL.map(r=>`<th>${r[1]}</th>`).join('')+'</tr>';
+ for(let sc=1;sc<=5;sc++){mx+=`<tr><td class="r">${sc}</td>`+REL.map(r=>{const z=zone(sc,r[0]);return `<td class="z${z}"><span class="lab">${ZN[z]}</span>${Q.map((q,i)=>i).filter(i=>st.s[i]===sc&&st.r[i]===r[0]).map(i=>`<span class="d">${i+1}</span>`).join('')}</td>`}).join('')+'</tr>'}
+ mx+='</table><p style="font-size:9pt;color:#555;margin:4px 0 0">Rows: score 1 (awful) to 5 (outstanding). Columns: relevance from most to least.</p>';
+ const dm='<table class="dm">'+D.map((d,di)=>{const idx=Q.map((q,i)=>i).filter(i=>Q[i].d===di),sum=idx.reduce((a,i)=>a+(st.s[i]||0),0),max=idx.length*5;return `<tr><td style="width:40%">${d[0]}</td><td><div class="bar"><i style="width:${(sum/max*100).toFixed(1)}%"></i></div></td><td style="width:12%;text-align:right">${sum}/${max}</td></tr>`}).join('')+'</table>';
+ const urgent=ranked.filter(o=>o.z<=2);
+ return `<div class="top"><div><h1>KWAKU Retention Diagnostic</h1><div>Priority map and recommendations · ${today}</div></div><img src="${logo}" alt="KWAKU-Rediscovered"></div>
+<table class="meta"><tr><td>Organization</td><td>${esc(st.org||'')}</td><td>Unit or division</td><td>${esc(st.div||'')}</td></tr><tr><td>Project Leader</td><td>${esc(st.lead||'')}</td><td>Project ID</td><td>${esc(st.pid||'')}</td></tr></table>
+<div class="sum"><div><b>${tot} / 100</b>total score (${cnt} of 20 scored)</div><div><b>${cnt?(tot/cnt).toFixed(1):'–'}</b>average score</div><div><b>${ranked.filter(o=>o.z===1).length}</b>key priorities</div></div>
+<h2>Scores by area</h2>${dm}
+<h2>Priority matrix</h2>${mx}
+<h2>Ranked priorities</h2>${ranked.length?'<ol class="rk">'+ranked.map(o=>`<li><span class="d z${o.z}">${o.i+1}</span> ${esc(Q[o.i].t)} · score ${st.s[o.i]}, ${REL.find(r=>r[0]===st.r[o.i])[1]} · <b>${ZN[o.z]}</b></li>`).join('')+'</ol>':'<p>No items scored yet.</p>'}
+<h2>Recommendations</h2>${urgent.length?urgent.map(o=>`<div class="rc"><b>${o.i+1}. ${esc(Q[o.i].t)} (${ZN[o.z]})</b><br>${Q[o.i].rc}<br><small>Evidence: ${Q[o.i].src}</small></div>`).join(''):'<p>No items in the key priority or improve zones.</p>'}
+<p class="foot">Prepared with the KWAKU Retention Diagnostic, built from Sirota Consulting's retention driver research (2002) and 2024–2026 military retention practice in eight countries. KWAKU-Rediscovered · Veteran-owned · Baltimore, MD.</p>`}
+let dl=null;try{if(window.claude&&claude.use)claude.use('downloads').then(x=>{dl=x}).catch(()=>{})}catch(e){}
+const pm=$('prmsg');
+document.querySelectorAll('.prbtn').forEach(b=>b.addEventListener('click',async()=>{
+ const body=reportBody();
+ if(dl){const html=`<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>KWAKU Retention Diagnostic ${esc(st.pid||'')}</title><style>${RCSS}</style></head><body>${body}<script>addEventListener('load',()=>setTimeout(()=>print(),300))<\/script></body></html>`;
+  const name='KWAKU-Retention-Diagnostic'+(st.pid?'-'+st.pid.replace(/[^\w-]+/g,'_'):'')+'.html';
+  try{await dl.save({filename:name,data:html});pm.textContent=msg.textContent='Report saved. Open the file and it will open the print dialog.'}catch(e){pm.textContent=msg.textContent=e&&e.code==='declined'?'Save cancelled.':'Printing is not available in this view. Open the downloaded HTML file to print.'}
+  return}
+ let pa=$('printarea');if(!pa){pa=document.createElement('div');pa.id='printarea';document.body.appendChild(pa)}
+ pa.innerHTML=`<style>@media print{#printarea{font:12pt/1.45 Arial,Helvetica,sans-serif}}${RCSS.replace(/body\{/,'#printarea{')}</style>`+body;
+ try{window.print()}catch(e){pm.textContent=msg.textContent='Printing is blocked here.'}
+}));
+$('dxcopy').addEventListener('click',async()=>{const lines=['KWAKU Retention Diagnostic',`Organization: ${st.org||'-'}`,`Unit or division: ${st.div||'-'}`,`Project Leader: ${st.lead||'-'}`,`Project ID: ${st.pid||'-'}`,''];
+ Q.forEach((q,i)=>lines.push(`${i+1}. ${q.t}: score ${st.s[i]||'-'}, ${st.r[i]?REL.find(r=>r[0]===st.r[i])[1]:'relevance not set'}${st.s[i]&&st.r[i]?' ('+ZN[zone(st.s[i],st.r[i])]+')':''}`));
+ const tot=Q.reduce((a,q,i)=>a+(st.s[i]||0),0);lines.push('',`Total: ${tot}/100`);
+ try{await navigator.clipboard.writeText(lines.join('\n'));msg.textContent='Results copied.'}catch(e){msg.textContent='Copy was blocked by the browser.'}});
+
+function route(){const h=location.hash.slice(1);const v=(h==='diag'||h.startsWith('dx-')||/^q\d+$/.test(h))?'dx':'main';
+ const was=document.body.dataset.view||'main';document.body.dataset.view=v;
+ const el=h&&document.getElementById(h);if(v!==was){if(el&&h!=='diag'&&h!=='top')el.scrollIntoView();else scrollTo(0,0)}}
+addEventListener('hashchange',route);route();
+}
+</script>
+</body>
+</html>
